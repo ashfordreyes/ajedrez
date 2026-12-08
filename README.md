@@ -1,0 +1,1 @@
+ajedrez is an experiment in distributed compute/p2p to see if its possible to host a completely free chess website, probably one already exists but this is an experiment for myself.
