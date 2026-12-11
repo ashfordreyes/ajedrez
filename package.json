@@ -1,0 +1,19 @@
+{
+  "name": "ajedrez",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Free peer-to-peer chess: click Play, get queued, get a game.",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --format=esm --target=es2022 --minify --outfile=dist/app.js",
+    "dev": "esbuild src/main.js --bundle --format=esm --target=es2022 --sourcemap --outfile=dist/app.js --servedir=. --watch",
+    "test": "node test/e2e.mjs"
+  },
+  "dependencies": {
+    "chess.js": "1.4.0",
+    "trystero": "0.27.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
