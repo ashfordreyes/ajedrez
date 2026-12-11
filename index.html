@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ajedrez</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>ajedrez</h1>
+
+    <section id="home">
+      <p class="lede">Free peer-to-peer chess. No accounts, no servers.</p>
+      <button id="play" class="primary">Play</button>
+      <p id="home-msg" class="msg" role="alert"></p>
+    </section>
+
+    <section id="queue" hidden>
+      <div class="spinner" aria-hidden="true"></div>
+      <p id="queue-status" role="status">Connecting to the lobby…</p>
+      <button id="cancel">Cancel</button>
+    </section>
+
+    <section id="game" hidden>
+      <p id="you-are"></p>
+      <div id="board"></div>
+      <p id="game-status" role="status"></p>
+      <div class="actions">
+        <button id="resign">Resign</button>
+        <button id="again" class="primary" hidden>Play again</button>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="dist/app.js"></script>
+</body>
+</html>
